@@ -1,0 +1,7 @@
+.wave-anim {
+  animation: waveBounce 1s infinite ease-in-out;
+}
+@keyframes waveBounce {
+  0%, 100% { height: 8px; y: 8; }
+  50% { height: 20px; y: 2; }
+}

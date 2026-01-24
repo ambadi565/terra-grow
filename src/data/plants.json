@@ -1,0 +1,2842 @@
+{
+    "plants": [
+        {
+            "id": 1,
+            "name": "Snake Plant",
+            "scientificName": "Sansevieria trifasciata",
+            "image": "https://tse2.mm.bing.net/th?q=Sansevieria+trifasciata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "low",
+            "temperature": "60-85°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "One of the most tolerant houseplants, perfect for beginners. Thrives on neglect and purifies indoor air.",
+            "careGuide": {
+                "watering": "Allow soil to dry completely between waterings. Water every 2-3 weeks in summer, less in winter.",
+                "light": "Tolerates low light but grows best in bright, indirect light. Avoid direct sunlight.",
+                "soil": "Well-draining potting mix. Add perlite or sand for better drainage.",
+                "fertilizer": "Feed monthly during growing season with balanced liquid fertilizer."
+            },
+            "tags": [
+                "beginner-friendly",
+                "low-maintenance",
+                "air-purifying",
+                "drought-tolerant"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Pothos",
+            "scientificName": "Epipremnum aureum",
+            "image": "https://tse2.mm.bing.net/th?q=Epipremnum+aureum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "65-85°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "A versatile trailing plant that's nearly impossible to kill. Great for hanging baskets or shelves.",
+            "careGuide": {
+                "watering": "Water when top inch of soil is dry. Yellow leaves indicate overwatering.",
+                "light": "Adapts to various light conditions. Variegation is more pronounced in brighter light.",
+                "soil": "Standard potting mix works well. Ensure good drainage.",
+                "fertilizer": "Monthly feeding during spring and summer with balanced fertilizer."
+            },
+            "tags": [
+                "beginner-friendly",
+                "trailing",
+                "air-purifying",
+                "versatile"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Peace Lily",
+            "scientificName": "Spathiphyllum",
+            "image": "https://tse2.mm.bing.net/th?q=Spathiphyllum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "low to medium indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Elegant plant with white flowers. Excellent air purifier that signals when it needs water by drooping.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist but not waterlogged. Drooping leaves signal thirst.",
+                "light": "Thrives in low to medium indirect light. Can tolerate fluorescent lighting.",
+                "soil": "Rich, loose potting soil with good drainage.",
+                "fertilizer": "Feed every 6 weeks during growing season."
+            },
+            "tags": [
+                "flowering",
+                "air-purifying",
+                "low-light",
+                "office-plant"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Spider Plant",
+            "scientificName": "Chlorophytum comosum",
+            "image": "https://tse2.mm.bing.net/th?q=Chlorophytum+comosum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "55-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Fast-growing plant that produces baby 'spiderettes'. Safe for pets and excellent air purifier.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Brown tips indicate fluoride sensitivity - use filtered water.",
+                "light": "Bright, indirect light. Avoid direct sun which can scorch leaves.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during growing season. Avoid over-fertilizing."
+            },
+            "tags": [
+                "pet-safe",
+                "air-purifying",
+                "easy-propagation",
+                "hanging-plant"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Monstera Deliciosa",
+            "scientificName": "Monstera deliciosa",
+            "image": "https://tse2.mm.bing.net/th?q=Monstera+deliciosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-85°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "The iconic Swiss Cheese Plant with dramatic split leaves. A statement piece for any room.",
+            "careGuide": {
+                "watering": "Water when top 2 inches are dry. Reduce in winter.",
+                "light": "Bright, indirect light for best fenestrations. Can tolerate lower light.",
+                "soil": "Chunky, well-draining mix with perlite and orchid bark.",
+                "fertilizer": "Monthly during growing season with liquid fertilizer."
+            },
+            "tags": [
+                "statement-plant",
+                "tropical",
+                "large-leaves",
+                "instagram-worthy"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Rubber Plant",
+            "scientificName": "Ficus elastica",
+            "image": "https://tse2.mm.bing.net/th?q=Ficus+elastica&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Bold, glossy leaves make this a stunning focal point. Burgundy and variegated varieties available.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Wipe leaves regularly to maintain shine.",
+                "light": "Bright, indirect light. Variegated types need more light.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "statement-plant",
+                "glossy-leaves",
+                "architectural"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Aloe Vera",
+            "scientificName": "Aloe barbadensis miller",
+            "image": "https://tse2.mm.bing.net/th?q=Aloe+barbadensis+miller&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "bright direct or indirect",
+            "humidity": "low",
+            "temperature": "55-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": true,
+            "humanAllergic": false,
+            "medicinalUses": [
+                "Burns",
+                "Skin irritation",
+                "Digestive aid"
+            ],
+            "description": "Succulent with healing gel inside leaves. Perfect for kitchen windowsills for easy access.",
+            "careGuide": {
+                "watering": "Deep watering when soil is completely dry. Very drought tolerant.",
+                "light": "Bright, indirect light. Can handle some direct sun.",
+                "soil": "Cactus or succulent mix with excellent drainage.",
+                "fertilizer": "Once in spring and summer with succulent fertilizer."
+            },
+            "tags": [
+                "medicinal",
+                "succulent",
+                "drought-tolerant",
+                "kitchen-plant"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Lavender",
+            "scientificName": "Lavandula",
+            "image": "https://tse2.mm.bing.net/th?q=Lavandula&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": true,
+            "humanAllergic": true,
+            "medicinalUses": [
+                "Stress relief",
+                "Sleep aid",
+                "Headache relief"
+            ],
+            "description": "Fragrant herb with calming properties. Needs good light and air circulation.",
+            "careGuide": {
+                "watering": "Water when soil is dry. Avoid overwatering.",
+                "light": "Full sun - at least 6 hours of direct light daily.",
+                "soil": "Sandy, well-draining soil. Add gravel for drainage.",
+                "fertilizer": "Light feeding in spring only."
+            },
+            "tags": [
+                "medicinal",
+                "fragrant",
+                "herb",
+                "flowering"
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Fiddle Leaf Fig",
+            "scientificName": "Ficus lyrata",
+            "image": "https://tse2.mm.bing.net/th?q=Ficus+lyrata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "challenging",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "65-75°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Instagram-famous plant with large, violin-shaped leaves. Requires consistent care but rewards with stunning growth.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Consistent watering schedule is key.",
+                "light": "Bright, indirect light. Rotate regularly for even growth.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "statement-plant",
+                "trendy",
+                "large-leaves",
+                "challenging"
+            ]
+        },
+        {
+            "id": 10,
+            "name": "ZZ Plant",
+            "scientificName": "Zamioculcas zamiifolia",
+            "image": "https://tse2.mm.bing.net/th?q=Zamioculcas+zamiifolia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "low",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Virtually indestructible plant with glossy, dark green leaves. Perfect for low-light spaces.",
+            "careGuide": {
+                "watering": "Allow soil to dry completely. Very drought tolerant.",
+                "light": "Tolerates low light but grows faster in bright, indirect light.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "2-3 times per year with balanced fertilizer."
+            },
+            "tags": [
+                "beginner-friendly",
+                "low-light",
+                "drought-tolerant",
+                "glossy-leaves"
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Boston Fern",
+            "scientificName": "Nephrolepis exaltata",
+            "image": "https://tse2.mm.bing.net/th?q=Nephrolepis+exaltata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "2-3 days",
+            "sunlight": "medium indirect",
+            "humidity": "high",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Lush, feathery fronds that add a touch of elegance. Great for bathrooms with high humidity.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist. Mist regularly.",
+                "light": "Indirect light. Avoid direct sun.",
+                "soil": "Rich, peaty potting mix.",
+                "fertilizer": "Monthly during growing season with diluted liquid fertilizer."
+            },
+            "tags": [
+                "pet-safe",
+                "high-humidity",
+                "hanging-plant",
+                "air-purifying"
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Jade Plant",
+            "scientificName": "Crassula ovata",
+            "image": "https://tse2.mm.bing.net/th?q=Crassula+ovata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "bright direct or indirect",
+            "humidity": "low",
+            "temperature": "65-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Lucky money plant with thick, oval leaves. Can live for decades with proper care.",
+            "careGuide": {
+                "watering": "Water when soil is completely dry. Very drought tolerant.",
+                "light": "Bright light with some direct sun for best growth.",
+                "soil": "Succulent or cactus mix with excellent drainage.",
+                "fertilizer": "3-4 times per year during growing season."
+            },
+            "tags": [
+                "succulent",
+                "longevity",
+                "drought-tolerant",
+                "lucky-plant"
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Calathea",
+            "scientificName": "Calathea orbifolia",
+            "image": "https://tse2.mm.bing.net/th?q=Calathea+orbifolia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "challenging",
+            "waterFrequency": "1 week",
+            "sunlight": "low to medium indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Prayer plant family with stunning patterned leaves. Leaves fold up at night like praying hands.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist with filtered water. Sensitive to chemicals.",
+                "light": "Low to medium indirect light. Avoid direct sun.",
+                "soil": "Well-draining, peat-based mix.",
+                "fertilizer": "Monthly during growing season with diluted fertilizer."
+            },
+            "tags": [
+                "pet-safe",
+                "patterned-leaves",
+                "high-humidity",
+                "prayer-plant"
+            ]
+        },
+        {
+            "id": 14,
+            "name": "English Ivy",
+            "scientificName": "Hedera helix",
+            "image": "https://tse2.mm.bing.net/th?q=Hedera+helix&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "50-70°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Classic trailing vine perfect for shelves and hanging baskets. Excellent air purifier.",
+            "careGuide": {
+                "watering": "Keep soil evenly moist. Allow to dry slightly between waterings.",
+                "light": "Bright, indirect light. Variegated types need more light.",
+                "soil": "Standard potting mix with good drainage.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "trailing",
+                "air-purifying",
+                "classic",
+                "hanging-plant"
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Philodendron",
+            "scientificName": "Philodendron hederaceum",
+            "image": "https://tse2.mm.bing.net/th?q=Philodendron+hederaceum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Heart-shaped leaves on trailing vines. Similar to pothos but with a distinctive look.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Yellow leaves mean overwatering.",
+                "light": "Adapts to various light levels. Grows faster in bright light.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during spring and summer."
+            },
+            "tags": [
+                "beginner-friendly",
+                "trailing",
+                "heart-shaped",
+                "versatile"
+            ]
+        },
+        {
+            "id": 16,
+            "name": "Basil",
+            "scientificName": "Ocimum basilicum",
+            "image": "https://tse2.mm.bing.net/th?q=Ocimum+basilicum&w=400&h=400&c=7",
+            "category": "herb",
+            "difficulty": "moderate",
+            "waterFrequency": "2-3 days",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "70-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": true,
+            "humanAllergic": false,
+            "medicinalUses": [
+                "Anti-inflammatory",
+                "Digestive aid",
+                "Antibacterial"
+            ],
+            "description": "Aromatic culinary herb. Perfect for kitchen windowsills with good sunlight.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist but not waterlogged.",
+                "light": "Full sun - at least 6 hours daily.",
+                "soil": "Rich, well-draining potting mix.",
+                "fertilizer": "Light feeding every 2-3 weeks."
+            },
+            "tags": [
+                "herb",
+                "culinary",
+                "medicinal",
+                "edible"
+            ]
+        },
+        {
+            "id": 17,
+            "name": "Mint",
+            "scientificName": "Mentha",
+            "image": "https://tse2.mm.bing.net/th?q=Mentha+plant&w=400&h=400&c=7",
+            "category": "herb",
+            "difficulty": "easy",
+            "waterFrequency": "3-4 days",
+            "sunlight": "bright indirect to direct",
+            "humidity": "medium",
+            "temperature": "55-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": true,
+            "humanAllergic": false,
+            "medicinalUses": [
+                "Digestive aid",
+                "Headache relief",
+                "Nausea relief"
+            ],
+            "description": "Vigorous aromatic herb. Grows rapidly and can be used fresh in drinks and cooking.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mint loves water.",
+                "light": "Partial shade to full sun.",
+                "soil": "Rich, moist potting mix.",
+                "fertilizer": "Light feeding monthly."
+            },
+            "tags": [
+                "herb",
+                "culinary",
+                "medicinal",
+                "fast-growing"
+            ]
+        },
+        {
+            "id": 18,
+            "name": "Rosemary",
+            "scientificName": "Salvia rosmarinus",
+            "image": "https://tse2.mm.bing.net/th?q=Salvia+rosmarinus&w=400&h=400&c=7",
+            "category": "herb",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": true,
+            "humanAllergic": false,
+            "medicinalUses": [
+                "Memory enhancement",
+                "Circulation",
+                "Antioxidant"
+            ],
+            "description": "Fragrant Mediterranean herb. Excellent for cooking and has cognitive benefits.",
+            "careGuide": {
+                "watering": "Allow soil to dry between waterings. Don't overwater.",
+                "light": "Full sun - at least 6 hours daily.",
+                "soil": "Sandy, well-draining soil.",
+                "fertilizer": "Light feeding in spring."
+            },
+            "tags": [
+                "herb",
+                "culinary",
+                "medicinal",
+                "fragrant"
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Tulsi (Holy Basil)",
+            "scientificName": "Ocimum tenuiflorum",
+            "image": "https://tse2.mm.bing.net/th?q=Ocimum+tenuiflorum&w=400&h=400&c=7",
+            "category": "herb",
+            "difficulty": "moderate",
+            "waterFrequency": "3-4 days",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "70-95°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": true,
+            "humanAllergic": false,
+            "medicinalUses": [
+                "Stress relief",
+                "Immunity boost",
+                "Respiratory health",
+                "Anti-inflammatory"
+            ],
+            "description": "Sacred plant in Ayurveda. Powerful adaptogen with numerous health benefits.",
+            "careGuide": {
+                "watering": "Keep soil moist but not waterlogged.",
+                "light": "Full sun for best growth.",
+                "soil": "Rich, well-draining potting mix.",
+                "fertilizer": "Organic fertilizer monthly."
+            },
+            "tags": [
+                "medicinal",
+                "sacred",
+                "ayurvedic",
+                "adaptogen"
+            ]
+        },
+        {
+            "id": 20,
+            "name": "Chamomile",
+            "scientificName": "Matricaria chamomilla",
+            "image": "https://tse2.mm.bing.net/th?q=Matricaria+chamomilla&w=400&h=400&c=7",
+            "category": "herb",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct to indirect",
+            "humidity": "medium",
+            "temperature": "60-68°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": true,
+            "humanAllergic": true,
+            "medicinalUses": [
+                "Sleep aid",
+                "Digestive comfort",
+                "Skin soothing",
+                "Relaxation"
+            ],
+            "description": "Daisy-like flowers used for calming tea. Easy to grow and harvest.",
+            "careGuide": {
+                "watering": "Water regularly, keeping soil moist.",
+                "light": "Full sun to partial shade.",
+                "soil": "Well-draining, slightly sandy soil.",
+                "fertilizer": "Light feeding once a month."
+            },
+            "tags": [
+                "medicinal",
+                "flowering",
+                "tea",
+                "calming"
+            ]
+        },
+        {
+            "id": 21,
+            "name": "Bird of Paradise",
+            "scientificName": "Strelitzia reginae",
+            "image": "https://tse2.mm.bing.net/th?q=Strelitzia+reginae&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright direct or indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Tropical statement plant with banana-like leaves. Can produce exotic orange flowers indoors.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Reduce in winter.",
+                "light": "Bright light with some direct sun for flowering.",
+                "soil": "Rich, well-draining potting mix.",
+                "fertilizer": "Bi-weekly during growing season."
+            },
+            "tags": [
+                "tropical",
+                "statement-plant",
+                "flowering",
+                "large"
+            ]
+        },
+        {
+            "id": 22,
+            "name": "String of Pearls",
+            "scientificName": "Senecio rowleyanus",
+            "image": "https://tse2.mm.bing.net/th?q=Senecio+rowleyanus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "low",
+            "temperature": "70-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Unique succulent with pearl-like leaves cascading down. Perfect for hanging containers.",
+            "careGuide": {
+                "watering": "Water when pearls look slightly deflated. Very drought tolerant.",
+                "light": "Bright, indirect light. Some morning sun is fine.",
+                "soil": "Cactus or succulent mix with excellent drainage.",
+                "fertilizer": "Once or twice during growing season."
+            },
+            "tags": [
+                "succulent",
+                "trailing",
+                "unique",
+                "hanging-plant"
+            ]
+        },
+        {
+            "id": 23,
+            "name": "Chinese Money Plant",
+            "scientificName": "Pilea peperomioides",
+            "image": "https://tse2.mm.bing.net/th?q=Pilea+peperomioides&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Trendy plant with round, coin-shaped leaves. Produces many babies for sharing.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Don't let it sit in water.",
+                "light": "Bright, indirect light. Rotate for even growth.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "trendy",
+                "pet-safe",
+                "sharing-plant",
+                "coin-shaped"
+            ]
+        },
+        {
+            "id": 24,
+            "name": "Anthurium",
+            "scientificName": "Anthurium andraeanum",
+            "image": "https://tse2.mm.bing.net/th?q=Anthurium+andraeanum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Glossy heart-shaped flowers in red, pink, or white. Blooms can last for months.",
+            "careGuide": {
+                "watering": "Keep soil lightly moist. Allow top layer to dry between waterings.",
+                "light": "Bright, indirect light for best flowering.",
+                "soil": "Orchid mix or well-draining, airy potting mix.",
+                "fertilizer": "Monthly with phosphorus-rich fertilizer."
+            },
+            "tags": [
+                "flowering",
+                "tropical",
+                "long-blooming",
+                "colorful"
+            ]
+        },
+        {
+            "id": 25,
+            "name": "Dracaena",
+            "scientificName": "Dracaena marginata",
+            "image": "https://tse2.mm.bing.net/th?q=Dracaena+marginata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Tall, architectural plant with spiky leaves. Various varieties available with different colors.",
+            "careGuide": {
+                "watering": "Water when top half of soil is dry. Sensitive to fluoride - use filtered water.",
+                "light": "Tolerates low light but prefers bright, indirect light.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "architectural",
+                "tall",
+                "air-purifying",
+                "low-maintenance"
+            ]
+        },
+        {
+            "id": 26,
+            "name": "Croton",
+            "scientificName": "Codiaeum variegatum",
+            "image": "https://tse2.mm.bing.net/th?q=Codiaeum+variegatum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "challenging",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct or indirect",
+            "humidity": "high",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Stunning multicolored foliage in red, orange, yellow, and green. Adds bold color to any space.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist. Mist regularly.",
+                "light": "Bright light needed to maintain vibrant colors.",
+                "soil": "Rich, well-draining potting mix.",
+                "fertilizer": "Monthly during growing season with balanced fertilizer."
+            },
+            "tags": [
+                "colorful",
+                "tropical",
+                "variegated",
+                "statement-plant"
+            ]
+        },
+        {
+            "id": 27,
+            "name": "Areca Palm",
+            "scientificName": "Dypsis lutescens",
+            "image": "https://tse2.mm.bing.net/th?q=Dypsis+lutescens&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Graceful palm with feathery fronds. Natural humidifier and excellent air purifier.",
+            "careGuide": {
+                "watering": "Keep soil slightly moist. Water when top inch is dry.",
+                "light": "Bright, indirect light. Avoid direct sun which can scorch leaves.",
+                "soil": "Well-draining potting mix with peat.",
+                "fertilizer": "Monthly during spring and summer."
+            },
+            "tags": [
+                "palm",
+                "air-purifying",
+                "pet-safe",
+                "tropical"
+            ]
+        },
+        {
+            "id": 28,
+            "name": "Ponytail Palm",
+            "scientificName": "Beaucarnea recurvata",
+            "image": "https://tse2.mm.bing.net/th?q=Beaucarnea+recurvata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "bright indirect to direct",
+            "humidity": "low",
+            "temperature": "60-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Not actually a palm! Bulbous trunk stores water, making it very drought tolerant.",
+            "careGuide": {
+                "watering": "Water thoroughly when soil is completely dry.",
+                "light": "Bright light with some direct sun.",
+                "soil": "Cactus or succulent mix with excellent drainage.",
+                "fertilizer": "2-3 times per year during growing season."
+            },
+            "tags": [
+                "drought-tolerant",
+                "pet-safe",
+                "unique",
+                "beginner-friendly"
+            ]
+        },
+        {
+            "id": 29,
+            "name": "Peperomia",
+            "scientificName": "Peperomia obtusifolia",
+            "image": "https://tse2.mm.bing.net/th?q=Peperomia+obtusifolia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "medium indirect",
+            "humidity": "medium",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Compact plant with thick, waxy leaves. Many varieties available in different colors and textures.",
+            "careGuide": {
+                "watering": "Allow soil to dry between waterings. Don't overwater.",
+                "light": "Medium to bright indirect light.",
+                "soil": "Well-draining potting mix with perlite.",
+                "fertilizer": "Monthly during growing season with diluted fertilizer."
+            },
+            "tags": [
+                "compact",
+                "pet-safe",
+                "desktop-plant",
+                "versatile"
+            ]
+        },
+        {
+            "id": 31,
+            "name": "African Violet",
+            "scientificName": "Saintpaulia ionantha",
+            "image": "https://tse2.mm.bing.net/th?q=Saintpaulia+ionantha&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Delicate flowering plant with fuzzy leaves and colorful blooms.",
+            "careGuide": {
+                "watering": "Keep soil moist but not wet. Water from bottom to avoid leaf spots.",
+                "light": "Bright, indirect light. 12-14 hours of light daily.",
+                "soil": "Well-draining African violet mix.",
+                "fertilizer": "Monthly with African violet fertilizer."
+            },
+            "tags": [
+                "flowering",
+                "pet-safe",
+                "compact"
+            ]
+        },
+        {
+            "id": 32,
+            "name": "Begonia",
+            "scientificName": "Begonia spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Begonia+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Colorful foliage and flowers. Many varieties available.",
+            "careGuide": {
+                "watering": "Water when top inch is dry. Avoid wetting leaves.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich, well-draining potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "flowering",
+                "colorful",
+                "foliage"
+            ]
+        },
+        {
+            "id": 33,
+            "name": "Bromeliad",
+            "scientificName": "Bromeliaceae",
+            "image": "https://tse2.mm.bing.net/th?q=Bromeliaceae&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Tropical plant with colorful bracts and long-lasting flowers.",
+            "careGuide": {
+                "watering": "Water in center cup and keep moist. Mist leaves.",
+                "light": "Bright, indirect light.",
+                "soil": "Orchid mix or bromeliad mix.",
+                "fertilizer": "Monthly with diluted fertilizer."
+            },
+            "tags": [
+                "tropical",
+                "flowering",
+                "long-blooming"
+            ]
+        },
+        {
+            "id": 34,
+            "name": "Cactus",
+            "scientificName": "Cactaceae",
+            "image": "https://tse2.mm.bing.net/th?q=Cactaceae&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "3-4 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Spiny succulent with various shapes and sizes.",
+            "careGuide": {
+                "watering": "Water when soil is completely dry. Very drought tolerant.",
+                "light": "Bright, direct light.",
+                "soil": "Cactus mix with excellent drainage.",
+                "fertilizer": "2-3 times per year."
+            },
+            "tags": [
+                "succulent",
+                "drought-tolerant",
+                "spiny"
+            ]
+        },
+        {
+            "id": 35,
+            "name": "Christmas Cactus",
+            "scientificName": "Schlumbergera",
+            "image": "https://tse2.mm.bing.net/th?q=Schlumbergera&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Holiday blooming cactus with pink, red, or white flowers.",
+            "careGuide": {
+                "watering": "Keep soil lightly moist. Water when top inch is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Monthly during blooming season."
+            },
+            "tags": [
+                "flowering",
+                "holiday",
+                "easy-care"
+            ]
+        },
+        {
+            "id": 36,
+            "name": "Coleus",
+            "scientificName": "Plectranthus scutellarioides",
+            "image": "https://tse2.mm.bing.net/th?q=Plectranthus+scutellarioides&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Colorful foliage plant with patterned leaves in various colors.",
+            "careGuide": {
+                "watering": "Keep soil moist. Water when top inch is dry.",
+                "light": "Bright, indirect light for vibrant colors.",
+                "soil": "Rich potting mix.",
+                "fertilizer": "Bi-weekly with balanced fertilizer."
+            },
+            "tags": [
+                "foliage",
+                "colorful",
+                "easy-propagation"
+            ]
+        },
+        {
+            "id": 37,
+            "name": "Cyclamen",
+            "scientificName": "Cyclamen persicum",
+            "image": "https://tse2.mm.bing.net/th?q=Cyclamen+persicum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "50-65°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Winter blooming plant with upswept petals and heart-shaped leaves.",
+            "careGuide": {
+                "watering": "Water from bottom. Keep soil moist but not wet.",
+                "light": "Bright, indirect light.",
+                "soil": "Well-draining potting mix.",
+                "fertilizer": "Monthly with bloom booster."
+            },
+            "tags": [
+                "flowering",
+                "winter-bloom",
+                "compact"
+            ]
+        },
+        {
+            "id": 38,
+            "name": "Dieffenbachia",
+            "scientificName": "Dieffenbachia spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Dieffenbachia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Bold foliage plant with white variegation. Great for low-light areas.",
+            "careGuide": {
+                "watering": "Keep soil moist. Water when top inch is dry.",
+                "light": "Low to bright indirect light.",
+                "soil": "Rich potting mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "foliage",
+                "variegated",
+                "air-purifying"
+            ]
+        },
+        {
+            "id": 39,
+            "name": "Fittonia",
+            "scientificName": "Fittonia spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Fittonia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "medium indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Nerve plant with colorful veins on leaves. Sensitive to dry conditions.",
+            "careGuide": {
+                "watering": "Keep soil consistently moist. Mist daily.",
+                "light": "Medium indirect light.",
+                "soil": "Rich, well-draining mix.",
+                "fertilizer": "Monthly with diluted fertilizer."
+            },
+            "tags": [
+                "pet-safe",
+                "veined-leaves",
+                "high-humidity"
+            ]
+        },
+        {
+            "id": 40,
+            "name": "Gloxinia",
+            "scientificName": "Sinningia speciosa",
+            "image": "https://tse2.mm.bing.net/th?q=Sinningia+speciosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Tubular flowers in various colors. Blooms in spring and summer.",
+            "careGuide": {
+                "watering": "Keep soil moist. Water when top is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich potting mix.",
+                "fertilizer": "Weekly during blooming."
+            },
+            "tags": [
+                "flowering",
+                "tubular-flowers",
+                "seasonal"
+            ]
+        },
+        {
+            "id": 41,
+            "name": "Hoya",
+            "scientificName": "Hoya carnosa",
+            "image": "https://tse2.mm.bing.net/th?q=Hoya+carnosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Wax plant with waxy leaves and star-shaped flowers.",
+            "careGuide": {
+                "watering": "Allow soil to dry between waterings.",
+                "light": "Bright, indirect light.",
+                "soil": "Well-draining mix.",
+                "fertilizer": "Monthly during growing season."
+            },
+            "tags": [
+                "flowering",
+                "waxy-leaves",
+                "trailing"
+            ]
+        },
+        {
+            "id": 42,
+            "name": "Kalanchoe",
+            "scientificName": "Kalanchoe blossfeldiana",
+            "image": "https://tse2.mm.bing.net/th?q=Kalanchoe+blossfeldiana&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Succulent with clusters of small flowers. Long blooming period.",
+            "careGuide": {
+                "watering": "Water when soil is dry. Drought tolerant.",
+                "light": "Bright, direct light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Monthly during blooming."
+            },
+            "tags": [
+                "succulent",
+                "flowering",
+                "long-bloom"
+            ]
+        },
+        {
+            "id": 43,
+            "name": "Lipstick Plant",
+            "scientificName": "Aeschynanthus",
+            "image": "https://tse2.mm.bing.net/th?q=Aeschynanthus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Tubular red flowers that resemble lipstick. Trailing habit.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist regularly.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "trailing",
+                "red-flowers"
+            ]
+        },
+        {
+            "id": 44,
+            "name": "Orchid",
+            "scientificName": "Phalaenopsis",
+            "image": "https://tse2.mm.bing.net/th?q=Phalaenopsis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Elegant flowers that can last for months. Moth orchid is most common.",
+            "careGuide": {
+                "watering": "Water when roots are silvery. Use orchid bark.",
+                "light": "Bright, indirect light.",
+                "soil": "Orchid bark.",
+                "fertilizer": "Weekly with orchid fertilizer."
+            },
+            "tags": [
+                "flowering",
+                "elegant",
+                "long-blooming"
+            ]
+        },
+        {
+            "id": 45,
+            "name": "Oxalis",
+            "scientificName": "Oxalis triangularis",
+            "image": "https://tse2.mm.bing.net/th?q=Oxalis+triangularis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Shamrock plant with purple leaves that fold at night.",
+            "careGuide": {
+                "watering": "Keep soil moist. Water when top is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "purple-leaves",
+                "folding-leaves"
+            ]
+        },
+        {
+            "id": 46,
+            "name": "Papyrus",
+            "scientificName": "Cyperus papyrus",
+            "image": "https://tse2.mm.bing.net/th?q=Cyperus+papyrus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Umbrella plant with thin stems topped with umbrella-like leaves.",
+            "careGuide": {
+                "watering": "Keep in water or very moist soil.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich, moist mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "tropical",
+                "umbrella-leaves",
+                "water-plant"
+            ]
+        },
+        {
+            "id": 47,
+            "name": "Parlor Palm",
+            "scientificName": "Chamaedorea elegans",
+            "image": "https://tse2.mm.bing.net/th?q=Chamaedorea+elegans&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Small palm perfect for low-light areas. Pet-safe and air-purifying.",
+            "careGuide": {
+                "watering": "Keep soil moist. Water when top is dry.",
+                "light": "Low to bright indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "palm",
+                "pet-safe",
+                "low-light",
+                "air-purifying"
+            ]
+        },
+        {
+            "id": 48,
+            "name": "Rex Begonia",
+            "scientificName": "Begonia rex",
+            "image": "https://tse2.mm.bing.net/th?q=Begonia+rex&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Stunning foliage with metallic colors and patterns.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist leaves.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "colorful",
+                "patterned"
+            ]
+        },
+        {
+            "id": 49,
+            "name": "Schefflera",
+            "scientificName": "Schefflera actinophylla",
+            "image": "https://tse2.mm.bing.net/th?q=Schefflera+actinophylla&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Umbrella plant with glossy leaves. Can grow tall.",
+            "careGuide": {
+                "watering": "Water when top inch is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "glossy",
+                "tall"
+            ]
+        },
+        {
+            "id": 50,
+            "name": "Sempervivum",
+            "scientificName": "Sempervivum tectorum",
+            "image": "https://tse2.mm.bing.net/th?q=Sempervivum+tectorum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "2-3 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Hens and chicks succulent. Forms rosettes.",
+            "careGuide": {
+                "watering": "Water when soil is dry. Drought tolerant.",
+                "light": "Bright, direct light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Rarely needed."
+            },
+            "tags": [
+                "succulent",
+                "rosettes",
+                "drought-tolerant"
+            ]
+        },
+        {
+            "id": 51,
+            "name": "Senecio",
+            "scientificName": "Senecio rowleyanus",
+            "image": "https://tse2.mm.bing.net/th?q=Senecio+rowleyanus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "low",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "String of pearls or other trailing succulents.",
+            "careGuide": {
+                "watering": "Water when dry. Drought tolerant.",
+                "light": "Bright, indirect light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "succulent",
+                "trailing",
+                "pearls"
+            ]
+        },
+        {
+            "id": 52,
+            "name": "Stephanotis",
+            "scientificName": "Stephanotis floribunda",
+            "image": "https://tse2.mm.bing.net/th?q=Stephanotis+floribunda&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "challenging",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Madagascar jasmine with fragrant white flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "fragrant",
+                "vine"
+            ]
+        },
+        {
+            "id": 53,
+            "name": "Streptocarpus",
+            "scientificName": "Streptocarpus spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Streptocarpus+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Cape primrose with trumpet-shaped flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "trumpet-flowers",
+                "pet-safe"
+            ]
+        },
+        {
+            "id": 54,
+            "name": "Syngonium",
+            "scientificName": "Syngonium podophyllum",
+            "image": "https://tse2.mm.bing.net/th?q=Syngonium+podophyllum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Arrowhead vine with variegated leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Low to bright indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "trailing",
+                "variegated",
+                "air-purifying"
+            ]
+        },
+        {
+            "id": 55,
+            "name": "Ti Plant",
+            "scientificName": "Cordyline fruticosa",
+            "image": "https://tse2.mm.bing.net/th?q=Cordyline+fruticosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Colorful foliage in red, pink, yellow.",
+            "careGuide": {
+                "watering": "Water when top inch is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "colorful",
+                "tropical"
+            ]
+        },
+        {
+            "id": 56,
+            "name": "Tradescantia",
+            "scientificName": "Tradescantia zebrina",
+            "image": "https://tse2.mm.bing.net/th?q=Tradescantia+zebrina&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Wandering jew with striped leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "trailing",
+                "striped",
+                "easy-propagation"
+            ]
+        },
+        {
+            "id": 57,
+            "name": "Umbrella Plant",
+            "scientificName": "Schefflera",
+            "image": "https://tse2.mm.bing.net/th?q=Schefflera+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Umbrella plant with glossy leaves.",
+            "careGuide": {
+                "watering": "Water when top inch is dry.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "umbrella",
+                "air-purifying"
+            ]
+        },
+        {
+            "id": 58,
+            "name": "Wandering Jew",
+            "scientificName": "Tradescantia",
+            "image": "https://tse2.mm.bing.net/th?q=Tradescantia+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Trailing plant with colorful leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "trailing",
+                "colorful",
+                "easy-care"
+            ]
+        },
+        {
+            "id": 59,
+            "name": "Zebra Plant",
+            "scientificName": "Aphelandra squarrosa",
+            "image": "https://tse2.mm.bing.net/th?q=Aphelandra+squarrosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Bold white veins on dark leaves. Yellow flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "veined",
+                "flowering"
+            ]
+        },
+        {
+            "id": 60,
+            "name": "Aglaonema",
+            "scientificName": "Aglaonema spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Aglaonema+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Chinese evergreen with colorful leaves.",
+            "careGuide": {
+                "watering": "Water when top inch is dry.",
+                "light": "Low to bright indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "colorful",
+                "low-light"
+            ]
+        },
+        {
+            "id": 61,
+            "name": "Alocasia",
+            "scientificName": "Alocasia spp.",
+            "image": "https://tse2.mm.bing.net/th?q=Alocasia+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Elephant ear with large leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "large-leaves",
+                "tropical"
+            ]
+        },
+        {
+            "id": 62,
+            "name": "Anubias",
+            "scientificName": "Anubias barteri",
+            "image": "https://tse2.mm.bing.net/th?q=Anubias+barteri&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low to medium indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Aquarium plant that can grow in soil.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Low to medium indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "aquarium-plant",
+                "pet-safe",
+                "easy"
+            ]
+        },
+        {
+            "id": 63,
+            "name": "Aphelandra",
+            "scientificName": "Aphelandra squarrosa",
+            "image": "https://tse2.mm.bing.net/th?q=Aphelandra+squarrosa&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Bold foliage with white veins.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "flowering",
+                "bold"
+            ]
+        },
+        {
+            "id": 64,
+            "name": "Aralia",
+            "scientificName": "Fatsia japonica",
+            "image": "https://tse2.mm.bing.net/th?q=Fatsia+japonica&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Japanese aralia with large leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "large-leaves",
+                "architectural"
+            ]
+        },
+        {
+            "id": 65,
+            "name": "Aspidistra",
+            "scientificName": "Aspidistra elatior",
+            "image": "https://tse2.mm.bing.net/th?q=Aspidistra+elatior&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low indirect",
+            "humidity": "medium",
+            "temperature": "50-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Cast iron plant. Very tough.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Low indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "tough",
+                "low-light",
+                "pet-safe"
+            ]
+        },
+        {
+            "id": 66,
+            "name": "Azalea",
+            "scientificName": "Rhododendron",
+            "image": "https://tse2.mm.bing.net/th?q=Rhododendron+azalea&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "60-70°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Flowering shrub with colorful blooms.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Acid mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "shrub",
+                "acid-loving"
+            ]
+        },
+        {
+            "id": 67,
+            "name": "Bamboo Palm",
+            "scientificName": "Chamaedorea seifrizii",
+            "image": "https://tse2.mm.bing.net/th?q=Chamaedorea+seifrizii&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "low to bright indirect",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Clumping palm. Pet-safe.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Low to bright indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "palm",
+                "pet-safe",
+                "clumping"
+            ]
+        },
+        {
+            "id": 68,
+            "name": "Banana Plant",
+            "scientificName": "Musa",
+            "image": "https://tse2.mm.bing.net/th?q=Musa+plant&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Tropical plant with large leaves.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "tropical",
+                "large-leaves",
+                "fruiting"
+            ]
+        },
+        {
+            "id": 69,
+            "name": "Bird's Nest Fern",
+            "scientificName": "Asplenium nidus",
+            "image": "https://tse2.mm.bing.net/th?q=Asplenium+nidus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "medium indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Nest-shaped fronds. Pet-safe.",
+            "careGuide": {
+                "watering": "Keep soil moist. Mist.",
+                "light": "Medium indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "fern",
+                "pet-safe",
+                "nest-shaped"
+            ]
+        },
+        {
+            "id": 70,
+            "name": "Black-eyed Susan Vine",
+            "scientificName": "Thunbergia alata",
+            "image": "https://tse2.mm.bing.net/th?q=Thunbergia+alata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Vine with yellow flowers and black centers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "vine",
+                "flowering",
+                "yellow-flowers"
+            ]
+        },
+        {
+            "id": 71,
+            "name": "Bleeding Heart",
+            "scientificName": "Dicentra spectabilis",
+            "image": "https://tse2.mm.bing.net/th?q=Dicentra+spectabilis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Heart-shaped flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "heart-shaped",
+                "perennial"
+            ]
+        },
+        {
+            "id": 72,
+            "name": "Bluebeard",
+            "scientificName": "Caryopteris",
+            "image": "https://tse2.mm.bing.net/th?q=Caryopteris&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Shrub with blue flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "shrub",
+                "blue-flowers",
+                "aromatic"
+            ]
+        },
+        {
+            "id": 73,
+            "name": "Bottlebrush",
+            "scientificName": "Callistemon",
+            "image": "https://tse2.mm.bing.net/th?q=Callistemon&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Red bottlebrush flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "red-flowers",
+                "shrub"
+            ]
+        },
+        {
+            "id": 74,
+            "name": "Bougainvillea",
+            "scientificName": "Bougainvillea",
+            "image": "https://tse2.mm.bing.net/th?q=Bougainvillea&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Vine with colorful bracts.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "vine",
+                "colorful",
+                "bracts"
+            ]
+        },
+        {
+            "id": 75,
+            "name": "Boxwood",
+            "scientificName": "Buxus",
+            "image": "https://tse2.mm.bing.net/th?q=Buxus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Evergreen shrub.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "shrub",
+                "evergreen",
+                "hedge"
+            ]
+        },
+        {
+            "id": 76,
+            "name": "Brunfelsia",
+            "scientificName": "Brunfelsia",
+            "image": "https://tse2.mm.bing.net/th?q=Brunfelsia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Flowering shrub with fragrant flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "fragrant",
+                "shrub"
+            ]
+        },
+        {
+            "id": 77,
+            "name": "Butterfly Bush",
+            "scientificName": "Buddleja",
+            "image": "https://tse2.mm.bing.net/th?q=Buddleja&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Attracts butterflies with flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "butterfly-attracting",
+                "shrub"
+            ]
+        },
+        {
+            "id": 78,
+            "name": "Calla Lily",
+            "scientificName": "Zantedeschia",
+            "image": "https://tse2.mm.bing.net/th?q=Zantedeschia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-75°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Elegant white flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "elegant",
+                "white-flowers"
+            ]
+        },
+        {
+            "id": 79,
+            "name": "Camellia",
+            "scientificName": "Camellia japonica",
+            "image": "https://tse2.mm.bing.net/th?q=Camellia+japonica&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Flowering shrub with large blooms.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Acid mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "shrub",
+                "acid-loving"
+            ]
+        },
+        {
+            "id": 80,
+            "name": "Cape Jasmine",
+            "scientificName": "Gardenia jasminoides",
+            "image": "https://tse2.mm.bing.net/th?q=Gardenia+jasminoides&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Fragrant white flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Acid mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "fragrant",
+                "white-flowers"
+            ]
+        },
+        {
+            "id": 81,
+            "name": "Cardinal Flower",
+            "scientificName": "Lobelia cardinalis",
+            "image": "https://tse2.mm.bing.net/th?q=Lobelia+cardinalis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Red tubular flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "red-flowers",
+                "hummingbird-attracting"
+            ]
+        },
+        {
+            "id": 82,
+            "name": "Carnation",
+            "scientificName": "Dianthus caryophyllus",
+            "image": "https://tse2.mm.bing.net/th?q=Dianthus+caryophyllus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Fragrant flowers in various colors.",
+            "careGuide": {
+                "watering": "Water when top is dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "fragrant",
+                "cut-flower"
+            ]
+        },
+        {
+            "id": 83,
+            "name": "Cast Iron Plant",
+            "scientificName": "Aspidistra elatior",
+            "image": "https://tse2.mm.bing.net/th?q=Aspidistra+elatior&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1-2 weeks",
+            "sunlight": "low indirect",
+            "humidity": "medium",
+            "temperature": "50-80°F",
+            "toxicToPets": false,
+            "airPurifying": true,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Very tough plant.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Low indirect.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "tough",
+                "low-light",
+                "pet-safe"
+            ]
+        },
+        {
+            "id": 84,
+            "name": "Century Plant",
+            "scientificName": "Agave americana",
+            "image": "https://tse2.mm.bing.net/th?q=Agave+americana&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "3-4 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "60-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Large succulent with spiny leaves.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Rarely."
+            },
+            "tags": [
+                "succulent",
+                "large",
+                "spiny"
+            ]
+        },
+        {
+            "id": 85,
+            "name": "Chrysanthemum",
+            "scientificName": "Chrysanthemum",
+            "image": "https://tse2.mm.bing.net/th?q=Chrysanthemum&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Daisy-like flowers in various colors.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "daisy",
+                "fall-blooming"
+            ]
+        },
+        {
+            "id": 86,
+            "name": "Cigar Plant",
+            "scientificName": "Cuphea ignea",
+            "image": "https://tse2.mm.bing.net/th?q=Cuphea+ignea&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Tubular orange flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "orange-flowers",
+                "hummingbird-attracting"
+            ]
+        },
+        {
+            "id": 87,
+            "name": "Cineraria",
+            "scientificName": "Pericallis",
+            "image": "https://tse2.mm.bing.net/th?q=Pericallis+Cineraria&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Colorful daisy flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "daisy",
+                "colorful"
+            ]
+        },
+        {
+            "id": 88,
+            "name": "Clematis",
+            "scientificName": "Clematis",
+            "image": "https://tse2.mm.bing.net/th?q=Clematis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Vine with large flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "vine",
+                "flowering",
+                "large-flowers"
+            ]
+        },
+        {
+            "id": 89,
+            "name": "Climbing Hydrangea",
+            "scientificName": "Hydrangea petiolaris",
+            "image": "https://tse2.mm.bing.net/th?q=Hydrangea+petiolaris&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "high",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Vine with white flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "vine",
+                "flowering",
+                "white-flowers"
+            ]
+        },
+        {
+            "id": 90,
+            "name": "Columbine",
+            "scientificName": "Aquilegia",
+            "image": "https://tse2.mm.bing.net/th?q=Aquilegia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Unique spurred flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "unique",
+                "perennial"
+            ]
+        },
+        {
+            "id": 91,
+            "name": "Coral Bells",
+            "scientificName": "Heuchera",
+            "image": "https://tse2.mm.bing.net/th?q=Heuchera&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Colorful foliage.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "foliage",
+                "colorful",
+                "perennial"
+            ]
+        },
+        {
+            "id": 92,
+            "name": "Coreopsis",
+            "scientificName": "Coreopsis",
+            "image": "https://tse2.mm.bing.net/th?q=Coreopsis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Yellow daisy flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "yellow-flowers",
+                "daisy"
+            ]
+        },
+        {
+            "id": 93,
+            "name": "Cosmos",
+            "scientificName": "Cosmos bipinnatus",
+            "image": "https://tse2.mm.bing.net/th?q=Cosmos+bipinnatus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Daisy-like flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "daisy",
+                "easy"
+            ]
+        },
+        {
+            "id": 94,
+            "name": "Creeping Jenny",
+            "scientificName": "Lysimachia nummularia",
+            "image": "https://tse2.mm.bing.net/th?q=Lysimachia+nummularia&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Trailing plant with yellow flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "trailing",
+                "flowering",
+                "yellow-flowers"
+            ]
+        },
+        {
+            "id": 95,
+            "name": "Creeping Phlox",
+            "scientificName": "Phlox subulata",
+            "image": "https://tse2.mm.bing.net/th?q=Phlox+subulata&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "60-75°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Ground cover with flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "ground-cover",
+                "perennial"
+            ]
+        },
+        {
+            "id": 96,
+            "name": "Crocus",
+            "scientificName": "Crocus",
+            "image": "https://tse2.mm.bing.net/th?q=Crocus&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "50-65°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Spring blooming bulbs.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "bulb",
+                "spring-blooming"
+            ]
+        },
+        {
+            "id": 97,
+            "name": "Crown of Thorns",
+            "scientificName": "Euphorbia milii",
+            "image": "https://tse2.mm.bing.net/th?q=Euphorbia+milii&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "2 weeks",
+            "sunlight": "bright direct",
+            "humidity": "low",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Succulent with thorny stems and flowers.",
+            "careGuide": {
+                "watering": "Water when dry.",
+                "light": "Bright, direct light.",
+                "soil": "Cactus mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "succulent",
+                "thorny",
+                "flowering"
+            ]
+        },
+        {
+            "id": 98,
+            "name": "Cigar Plant",
+            "scientificName": "Cuphea ignea",
+            "image": "https://tse2.mm.bing.net/th?q=Cuphea+ignea&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Tubular orange flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "orange-flowers",
+                "hummingbird-attracting"
+            ]
+        },
+        {
+            "id": 99,
+            "name": "Cineraria",
+            "scientificName": "Pericallis",
+            "image": "https://tse2.mm.bing.net/th?q=Pericallis+Cineraria&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "easy",
+            "waterFrequency": "1 week",
+            "sunlight": "bright indirect",
+            "humidity": "medium",
+            "temperature": "60-70°F",
+            "toxicToPets": false,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": true,
+            "description": "Colorful daisy flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, indirect light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "flowering",
+                "daisy",
+                "colorful"
+            ]
+        },
+        {
+            "id": 100,
+            "name": "Clematis",
+            "scientificName": "Clematis",
+            "image": "https://tse2.mm.bing.net/th?q=Clematis&w=400&h=400&c=7",
+            "category": "indoor",
+            "difficulty": "moderate",
+            "waterFrequency": "1 week",
+            "sunlight": "bright direct",
+            "humidity": "medium",
+            "temperature": "65-80°F",
+            "toxicToPets": true,
+            "airPurifying": false,
+            "medicinal": false,
+            "humanAllergic": false,
+            "description": "Vine with large flowers.",
+            "careGuide": {
+                "watering": "Keep soil moist.",
+                "light": "Bright, direct light.",
+                "soil": "Rich mix.",
+                "fertilizer": "Monthly."
+            },
+            "tags": [
+                "vine",
+                "flowering",
+                "large-flowers"
+            ]
+        }
+    ]
+}
