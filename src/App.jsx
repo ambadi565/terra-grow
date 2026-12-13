@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { UserProvider, useUser } from './context/UserContext';
 import { GardenProvider } from './context/GardenContext';
@@ -5,17 +6,19 @@ import { ThemeProvider } from './context/ThemeContext';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import Layout from './components/layout/Layout';
 import Auth from './pages/Auth';
-import Home from './pages/Home';
-import Onboarding from './pages/Onboarding';
-import Garden from './pages/Garden';
-import Chatbot from './pages/Chatbot';
-import Community from './pages/Community';
-import PlantLibrary from './pages/PlantLibrary';
-import VirtualGarden from './pages/VirtualGarden';
-import AirQuality from './pages/AirQuality';
-import KnowledgeHub from './pages/KnowledgeHub';
-import Recommendations from './pages/Recommendations';
-import Profile from './pages/Profile';
+
+// Pages load on demand so the first screen downloads less code
+const Home = lazy(() => import('./pages/Home'));
+const Onboarding = lazy(() => import('./pages/Onboarding'));
+const Garden = lazy(() => import('./pages/Garden'));
+const Chatbot = lazy(() => import('./pages/Chatbot'));
+const Community = lazy(() => import('./pages/Community'));
+const PlantLibrary = lazy(() => import('./pages/PlantLibrary'));
+const VirtualGarden = lazy(() => import('./pages/VirtualGarden'));
+const AirQuality = lazy(() => import('./pages/AirQuality'));
+const KnowledgeHub = lazy(() => import('./pages/KnowledgeHub'));
+const Recommendations = lazy(() => import('./pages/Recommendations'));
+const Profile = lazy(() => import('./pages/Profile'));
 
 function AppRoutes() {
   const { currentUser } = useAuth();
@@ -34,15 +37,18 @@ function AppRoutes() {
   // If onboarding not completed, redirect to onboarding
   if (!user.completed) {
     return (
-      <Routes>
-        <Route path="/onboarding" element={<Onboarding />} />
-        <Route path="*" element={<Navigate to="/onboarding" replace />} />
-      </Routes>
+      <Suspense fallback={null}>
+        <Routes>
+          <Route path="/onboarding" element={<Onboarding />} />
+          <Route path="*" element={<Navigate to="/onboarding" replace />} />
+        </Routes>
+      </Suspense>
     );
   }
 
   return (
     <Layout>
+      <Suspense fallback={null}>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/garden" element={<Garden />} />
@@ -58,6 +64,7 @@ function AppRoutes() {
         <Route path="/onboarding" element={<Navigate to="/" replace />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      </Suspense>
     </Layout>
   );
 }
