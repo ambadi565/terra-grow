@@ -25,20 +25,21 @@ import {
 
 export default function Community() {
     const { currentUser } = useAuth();
-    const [posts, setPosts] = useState([]);
+    // Posts are stored with the filter they were loaded for, so a filter
+    // change shows the loader until matching posts arrive
+    const [postsState, setPostsState] = useState({ filter: null, posts: [] });
     const [showNewPost, setShowNewPost] = useState(false);
     const [newPostContent, setNewPostContent] = useState('');
     const [selectedImage, setSelectedImage] = useState(null);
     const [imagePreview, setImagePreview] = useState(null);
     const [activeFilter, setActiveFilter] = useState('all');
-    const [loading, setLoading] = useState(true);
     const [posting, setPosting] = useState(false);
 
     // Comment State
     const [activeCommentPostId, setActiveCommentPostId] = useState(null);
-    const [postComments, setPostComments] = useState([]);
+    // Comments are stored with the post they belong to, for the same reason
+    const [commentsState, setCommentsState] = useState({ postId: null, comments: [] });
     const [commentText, setCommentText] = useState('');
-    const [loadingComments, setLoadingComments] = useState(false);
 
     // Featured Users State
     const [featuredUsers, setFeaturedUsers] = useState([]);
@@ -54,11 +55,14 @@ export default function Community() {
         fetchUsers();
     }, []);
 
+    const loading = postsState.filter !== activeFilter;
+    const posts = postsState.posts;
+    const loadingComments = !!activeCommentPostId && commentsState.postId !== activeCommentPostId;
+    const postComments = commentsState.postId === activeCommentPostId ? commentsState.comments : [];
+
     useEffect(() => {
-        setLoading(true);
         const unsubscribe = subscribeToPosts((postsData) => {
-            setPosts(postsData);
-            setLoading(false);
+            setPostsState({ filter: activeFilter, posts: postsData });
         }, activeFilter);
 
         return () => unsubscribe();
@@ -122,24 +126,16 @@ export default function Community() {
 
     // Comment Logic
     useEffect(() => {
-        let unsubscribe = () => { };
-
-        if (activeCommentPostId) {
-            setLoadingComments(true);
-            setPostComments([]); // Clear previous comments
-            unsubscribe = subscribeToComments(activeCommentPostId, (commentsData) => {
-                setPostComments(commentsData);
-                setLoadingComments(false);
-            });
-        }
-
+        if (!activeCommentPostId) return undefined;
+        const unsubscribe = subscribeToComments(activeCommentPostId, (commentsData) => {
+            setCommentsState({ postId: activeCommentPostId, comments: commentsData });
+        });
         return () => unsubscribe();
     }, [activeCommentPostId]);
 
     const toggleComments = (postId) => {
         if (activeCommentPostId === postId) {
             setActiveCommentPostId(null);
-            setPostComments([]);
         } else {
             setActiveCommentPostId(postId);
         }
