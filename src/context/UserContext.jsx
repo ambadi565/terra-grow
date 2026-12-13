@@ -41,8 +41,11 @@ export function UserProvider({ children }) {
     });
 
     // 1. Sync UserContext state with AuthContext (Server Truth)
+    // An effect is right here: it copies the signed-in name once when auth
+    // changes, and later local edits must still be able to replace it.
     useEffect(() => {
         if (currentUser) {
+            // eslint-disable-next-line react-hooks/set-state-in-effect
             setUser(prev => ({
                 ...prev,
                 name: currentUser.displayName || prev.name, // Prefer server name
