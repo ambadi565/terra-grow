@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback, useRef, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
     Droplets,
@@ -204,7 +204,6 @@ export default function Onboarding() {
 function WelcomeStep({ user, updateUser }) {
     const [searchTerm, setSearchTerm] = useState('');
     const [showDropdown, setShowDropdown] = useState(false);
-    const [filteredCountries, setFilteredCountries] = useState(countries);
 
     const nameInputRef = useRef(null);
     const cityInputRef = useRef(null);
@@ -216,12 +215,12 @@ function WelcomeStep({ user, updateUser }) {
         }
     }, [user.country]);
 
-    useEffect(() => {
-        const filtered = countries.filter(country =>
+    const filteredCountries = useMemo(
+        () => countries.filter(country =>
             country.toLowerCase().includes(searchTerm.toLowerCase())
-        );
-        setFilteredCountries(filtered);
-    }, [searchTerm]);
+        ),
+        [searchTerm]
+    );
 
     const handleCountrySelect = (country) => {
         updateUser({ country });
