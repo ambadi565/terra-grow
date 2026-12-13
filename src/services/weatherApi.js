@@ -15,7 +15,7 @@ const mockWeatherData = {
     feelsLike: 26
 };
 
-export async function getCurrentWeather(city = null) {
+export async function getCurrentWeather(city = null, lat = null, lon = null) {
     // If no API key configured, return mock data
     if (!API_KEY) {
         return mockWeatherData;
@@ -25,6 +25,8 @@ export async function getCurrentWeather(city = null) {
         let url;
         if (city) {
             url = `${BASE_URL}/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`;
+        } else if (lat != null && lon != null) {
+            url = `${BASE_URL}/weather?lat=${lat}&lon=${lon}&appid=${API_KEY}&units=metric`;
         } else {
             // Try to get user's location
             const position = await getCurrentPosition();
