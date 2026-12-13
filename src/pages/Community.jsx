@@ -18,7 +18,7 @@ import {
     likePost,
     unlikePost,
     addComment,
-
+    subscribeToComments,
     uploadImage,
     getFeaturedUsers
 } from '../services/communityService';
