@@ -31,4 +31,9 @@ export default defineConfig([
     files: ['src/api/gemini.js', 'src/api/weather.js'],
     languageOptions: { globals: globals.node },
   },
+  {
+    // Context modules export their provider together with its hook
+    files: ['src/context/**/*.jsx'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
 ])
