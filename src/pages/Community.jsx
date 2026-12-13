@@ -154,7 +154,7 @@ export default function Community() {
         try {
             let imageUrl = null;
             if (selectedImage) {
-                imageUrl = await uploadImage(selectedImage, currentUser.uid);
+                imageUrl = await uploadImage(selectedImage);
             }
 
             await createPost({

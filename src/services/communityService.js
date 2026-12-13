@@ -5,7 +5,6 @@ import {
   getDoc,
   doc,
   updateDoc,
-  deleteDoc,
   onSnapshot,
   query,
   orderBy,
@@ -17,6 +16,7 @@ import {
   limit
 } from 'firebase/firestore';
 import { db } from '../api/firebase';
+import { compressImage } from '../utils/imageUtils';
 
 const POSTS_COLLECTION = 'posts';
 const COMMENTS_COLLECTION = 'comments';
@@ -134,9 +134,7 @@ export function subscribeToComments(postId, callback) {
 
 // Image Upload
 // Image Upload
-import { compressImage } from '../utils/imageUtils';
-
-export async function uploadImage(file, userId) {
+export async function uploadImage(file) {
   try {
     // Compress image and return Base64 string
     const base64Image = await compressImage(file);
