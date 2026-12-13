@@ -26,4 +26,9 @@ export default defineConfig([
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
     },
   },
+  {
+    // Serverless functions run on Node, not in the browser
+    files: ['src/api/gemini.js', 'src/api/weather.js'],
+    languageOptions: { globals: globals.node },
+  },
 ])
