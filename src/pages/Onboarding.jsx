@@ -202,18 +202,12 @@ export default function Onboarding() {
 }
 
 function WelcomeStep({ user, updateUser }) {
-    const [searchTerm, setSearchTerm] = useState('');
+    const [searchTerm, setSearchTerm] = useState(user.country || '');
     const [showDropdown, setShowDropdown] = useState(false);
 
     const nameInputRef = useRef(null);
     const cityInputRef = useRef(null);
     const countryInputRef = useRef(null);
-
-    useEffect(() => {
-        if (user.country) {
-            setSearchTerm(user.country);
-        }
-    }, [user.country]);
 
     const filteredCountries = useMemo(
         () => countries.filter(country =>
