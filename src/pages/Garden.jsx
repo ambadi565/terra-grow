@@ -16,7 +16,7 @@ import {
 import { useGarden } from '../context/GardenContext';
 
 export default function Garden() {
-    const { plants, waterPlant, removePlant, updatePlant } = useGarden();
+    const { plants, waterPlant, removePlant } = useGarden();
     const [selectedPlant, setSelectedPlant] = useState(null);
     const [showDeleteConfirm, setShowDeleteConfirm] = useState(null);
 
