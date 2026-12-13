@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useMemo } from 'react';
 import {
     Wind,
     Leaf,
@@ -164,14 +164,11 @@ function getRecommendations(airQuality, plants, userProfile) {
 export default function AirQuality() {
     const { user } = useUser();
     const { plants } = useGarden();
-    const [airQuality, setAirQuality] = useState(null);
-    const [recommendations, setRecommendations] = useState([]);
-
-    useEffect(() => {
-        const aq = estimateAirQuality(plants, user);
-        setAirQuality(aq);
-        setRecommendations(getRecommendations(aq, plants, user));
-    }, [plants, user]);
+    const airQuality = useMemo(() => estimateAirQuality(plants, user), [plants, user]);
+    const recommendations = useMemo(
+        () => getRecommendations(airQuality, plants, user),
+        [airQuality, plants, user]
+    );
 
     if (!airQuality) return null;
 
