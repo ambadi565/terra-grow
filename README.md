@@ -18,7 +18,7 @@ Terra is a React web app for people who want plants at home but keep losing them
 
 ## Getting started
 
-You need Node.js 20 or later.
+You need Node.js 20.19 or later.
 
 ```bash
 npm install
