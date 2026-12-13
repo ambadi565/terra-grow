@@ -10,7 +10,7 @@ import {
     X,
     Plus
 } from 'lucide-react';
-import { getAllPlants, searchPlants, getCategories } from '../services/plantApi';
+import { getAllPlants, getCategories } from '../services/plantApi';
 import { useGarden } from '../context/GardenContext';
 
 export default function PlantLibrary() {
