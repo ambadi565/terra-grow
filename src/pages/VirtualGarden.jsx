@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import {
     Palette,
     Maximize2,
@@ -12,7 +12,6 @@ import {
     Grid3X3,
     Eye
 } from 'lucide-react';
-import { useGarden } from '../context/GardenContext';
 import { getAllPlants } from '../services/plantApi';
 
 const roomShapes = [
@@ -22,7 +21,6 @@ const roomShapes = [
 ];
 
 export default function VirtualGarden() {
-    const { plants: gardenPlants } = useGarden();
     const allPlants = getAllPlants();
     const canvasRef = useRef(null);
 
@@ -34,7 +32,6 @@ export default function VirtualGarden() {
 
     const [placedPlants, setPlacedPlants] = useState([]);
     const [selectedPlantToPlace, setSelectedPlantToPlace] = useState(null);
-    const [draggedPlant, setDraggedPlant] = useState(null);
     const [showARMode, setShowARMode] = useState(false);
     const [showGrid, setShowGrid] = useState(true);
 
@@ -61,7 +58,6 @@ export default function VirtualGarden() {
 
     const handleDragStart = (e, plant) => {
         e.dataTransfer.setData('text/plain', JSON.stringify(plant));
-        setDraggedPlant(plant);
     };
 
     const handleDrop = (e) => {
@@ -85,7 +81,6 @@ export default function VirtualGarden() {
         } catch (err) {
             console.error('Drop error:', err);
         }
-        setDraggedPlant(null);
     };
 
     const handleRemovePlant = (plantInstanceId) => {
