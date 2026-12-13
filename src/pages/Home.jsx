@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import {
     Flower2,
@@ -22,7 +22,7 @@ export default function Home() {
     const { user } = useUser();
     const { plants } = useGarden();
     const [weather, setWeather] = useState(null);
-    const [recommendations, setRecommendations] = useState([]);
+    const recommendations = useMemo(() => getRecommendedPlants(user).slice(0, 3), [user]);
 
     useEffect(() => {
         // Fetch weather based on user city or geolocation
@@ -51,10 +51,6 @@ export default function Home() {
         } else {
             setWeather({ error: 'No location or city set. Weather unavailable.' });
         }
-
-        // Get top recommendations
-        const recs = getRecommendedPlants(user);
-        setRecommendations(recs.slice(0, 3));
     }, [user]);
 
     const getPlantsNeedingWater = () => {
