@@ -9,6 +9,11 @@ let currentAudio = null;
 
 // speakText now accepts optional callbacks: { onPlay, onPause, onEnd }
 export async function speakText(text, { onPlay, onPause, onEnd } = {}) {
+  // Read-aloud is optional: without a key, skip the request instead of failing
+  if (!ELEVENLABS_API_KEY) {
+    console.warn('Read-aloud is off: set VITE_ELEVENLABS_API_KEY to enable it.');
+    return;
+  }
   try {
     const response = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${VOICE_ID}`, {
       method: 'POST',
@@ -35,7 +40,8 @@ export async function speakText(text, { onPlay, onPause, onEnd } = {}) {
     if (onPlay) currentAudio.addEventListener('play', onPlay);
     if (onPause) currentAudio.addEventListener('pause', onPause);
     if (onEnd) currentAudio.addEventListener('ended', onEnd);
-    currentAudio.play();
+    // play() rejects if the browser blocks audio; report it like other errors
+    await currentAudio.play();
   } catch (err) {
     console.error('Error with ElevenLabs TTS:', err);
   }
