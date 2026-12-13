@@ -436,7 +436,6 @@ function WateringStep({ user, updateUser }) {
 }
 
 function TimeStep({ user, updateUser }) {
-    const timeOptions = [5, 10, 15, 30, 60];
     const preferredTimes = [
         { value: 'morning', label: '🌅 Morning' },
         { value: 'afternoon', label: '☀️ Afternoon' },
