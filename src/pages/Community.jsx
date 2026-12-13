@@ -23,64 +23,6 @@ import {
     getFeaturedUsers
 } from '../services/communityService';
 
-// Mock community data
-const mockPosts = [
-    {
-        id: 1,
-        user: { name: 'Sarah Green', avatar: 'S', level: 'Plant Expert' },
-        content: 'My Monstera finally unfurled a new leaf! 🌿 The fenestrations are getting better with each leaf. Tip: Make sure yours gets bright indirect light!',
-        image: 'https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600',
-        plants: ['Monstera'],
-        likes: 42,
-        comments: 8,
-        timestamp: '2 hours ago',
-        liked: false
-    },
-    {
-        id: 2,
-        user: { name: 'Mike Bloom', avatar: 'M', level: 'Beginner' },
-        content: 'First time propagating my pothos in water. Any tips on when to transfer to soil? The roots are about 2 inches now.',
-        image: 'https://images.unsplash.com/photo-1620127252536-03bdfab7a1b5?w=600',
-        plants: ['Pothos'],
-        likes: 18,
-        comments: 12,
-        timestamp: '5 hours ago',
-        liked: true
-    },
-    {
-        id: 3,
-        user: { name: 'Luna Garden', avatar: 'L', level: 'Enthusiast' },
-        content: 'Sunday plant care routine complete! 🌱 Watered everyone, rotated for even light exposure, and checked for pests. Self-care includes plant care!',
-        plants: ['Snake Plant', 'Peace Lily', 'Spider Plant'],
-        likes: 67,
-        comments: 15,
-        timestamp: '1 day ago',
-        liked: false
-    },
-    {
-        id: 4,
-        user: { name: 'Alex Fernandez', avatar: 'A', level: 'Plant Parent' },
-        content: 'My fiddle leaf fig is dropping leaves 😢 It gets 6 hours of indirect light and I water when the top inch is dry. Any suggestions?',
-        image: 'https://images.unsplash.com/photo-1545241047-6083a3684587?w=600',
-        plants: ['Fiddle Leaf Fig'],
-        likes: 23,
-        comments: 31,
-        timestamp: '1 day ago',
-        liked: false
-    },
-    {
-        id: 5,
-        user: { name: 'Garden Goddess', avatar: 'G', level: 'Expert' },
-        content: 'Harvested fresh basil and mint from my kitchen garden today! Nothing beats growing your own herbs. Started these from seeds 8 weeks ago.',
-        image: 'https://images.unsplash.com/photo-1518843875459-f738682238a6?w=600',
-        plants: ['Basil', 'Mint'],
-        likes: 89,
-        comments: 24,
-        timestamp: '2 days ago',
-        liked: true
-    }
-];
-
 export default function Community() {
     const { currentUser } = useAuth();
     const [posts, setPosts] = useState([]);
