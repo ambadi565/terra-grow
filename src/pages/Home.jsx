@@ -21,7 +21,12 @@ import { getRecommendedPlants } from '../services/plantApi';
 export default function Home() {
     const { user } = useUser();
     const { plants } = useGarden();
-    const [weather, setWeather] = useState(null);
+    // No city and no geolocation: nothing to fetch, so start with the message
+    const [weather, setWeather] = useState(() =>
+        !user.city && !navigator.geolocation
+            ? { error: 'No location or city set. Weather unavailable.' }
+            : null
+    );
     const recommendations = useMemo(() => getRecommendedPlants(user).slice(0, 3), [user]);
 
     useEffect(() => {
@@ -48,8 +53,6 @@ export default function Home() {
                     setWeather({ error: 'Location denied. Weather unavailable.' });
                 }
             );
-        } else {
-            setWeather({ error: 'No location or city set. Weather unavailable.' });
         }
     }, [user]);
 
