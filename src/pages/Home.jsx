@@ -44,7 +44,7 @@ export default function Home() {
                         })
                         .catch(() => setWeather({ error: 'Weather data unavailable.' }));
                 },
-                (err) => {
+                () => {
                     setWeather({ error: 'Location denied. Weather unavailable.' });
                 }
             );
