@@ -24,6 +24,7 @@ export function GardenProvider({ children }) {
     const addPlant = (plant) => {
         const newPlant = {
             ...plant,
+            plantId: plant.plantId ?? plant.id, // library id, kept so pages can match it
             id: Date.now(),
             addedAt: new Date().toISOString(),
             lastWatered: null,
