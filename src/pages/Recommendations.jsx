@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Link } from 'react-router-dom';
 import {
@@ -20,25 +20,18 @@ export default function Recommendations() {
     const { user } = useUser();
     const { plants: gardenPlants, addPlant } = useGarden();
     const location = useLocation();
-    const [recommendations, setRecommendations] = useState([]);
-    const [filter, setFilter] = useState('all');
-    const [addedPlants, setAddedPlants] = useState(new Set());
+    // A filter picked on the page wins; otherwise use ?filter= from the URL
+    const [pickedFilter, setFilter] = useState(null);
+    const urlFilter = new URLSearchParams(location.search).get('filter');
+    const filter = pickedFilter ?? urlFilter ?? 'all';
 
-    // Set filter from query string on mount
-    useEffect(() => {
-        const params = new URLSearchParams(location.search);
-        const filterParam = params.get('filter');
-        if (filterParam) setFilter(filterParam);
-    }, [location.search]);
+    const recommendations = useMemo(() => getRecommendedPlants(user), [user]);
 
-    useEffect(() => {
-        const recs = getRecommendedPlants(user);
-        setRecommendations(recs);
-
-        // Track already added plants
-        const added = new Set(gardenPlants.map(p => p.id));
-        setAddedPlants(added);
-    }, [user, gardenPlants]);
+    // Library ids of plants already in the garden
+    const addedPlants = useMemo(
+        () => new Set(gardenPlants.map(p => p.plantId ?? p.id)),
+        [gardenPlants]
+    );
 
     const filteredRecommendations = recommendations.filter(plant => {
         if (filter === 'all') return true;
@@ -51,7 +44,6 @@ export default function Recommendations() {
 
     const handleAddPlant = (plant) => {
         addPlant(plant);
-        setAddedPlants(prev => new Set([...prev, plant.id]));
     };
 
     const getDifficultyColor = (difficulty) => {
